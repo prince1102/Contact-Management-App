@@ -1,0 +1,50 @@
+<%- include('../partials/header') %>
+
+<div id="authStatus"></div>
+
+<div class="row">
+  <div class="col-md-4">
+    <div class="card shadow-sm p-3 mb-3">
+      <h5 class="mb-3">Add / Edit Contact</h5>
+
+      <form id="contactForm">
+        <input type="hidden" id="contactId" />
+
+        <div class="mb-2">
+          <label class="form-label">Name</label>
+          <input id="c_name" class="form-control" required />
+        </div>
+
+        <div class="mb-2">
+          <label class="form-label">Email</label>
+          <input id="c_email" class="form-control" type="email" required />
+        </div>
+
+        <div class="mb-2">
+          <label class="form-label">Phone</label>
+          <input id="c_phone" class="form-control" required />
+        </div>
+
+        <div class="mb-2">
+          <label class="form-label">Type</label>
+          <select id="c_type" class="form-select">
+            <option value="personal">Personal</option>
+            <option value="professional">Professional</option>
+          </select>
+        </div>
+
+        <button class="btn btn-primary w-100 mt-2" type="submit">Save</button>
+      </form>
+
+      <button id="refreshBtn" class="btn btn-outline-secondary w-100 mt-2">
+        Refresh
+      </button>
+    </div>
+  </div>
+
+  <div class="col-md-8">
+    <div class="row" id="contactsList"></div>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

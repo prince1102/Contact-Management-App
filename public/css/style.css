@@ -1,0 +1,51 @@
+/* style.css - final polished look */
+
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(120deg, #f5f7fb 0%, #e8eef8 100%);
+  min-height: 100vh;
+  color: #1f2937;
+}
+
+/* Navbar */
+.navbar-brand {
+  letter-spacing: 0.6px;
+}
+
+/* Cards */
+.card {
+  border-radius: 14px;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 8px;
+  transition: all 0.18s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+.btn-success:hover {
+  transform: translateY(-2px);
+}
+
+/* Contact card */
+.contact-card {
+  padding: 14px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(20, 30, 40, 0.06);
+  margin-bottom: 14px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.contact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 34px rgba(20, 30, 40, 0.08);
+}
+
+/* Small screens */
+@media (max-width: 767px) {
+  .contact-card {
+    padding: 12px;
+  }
+}
